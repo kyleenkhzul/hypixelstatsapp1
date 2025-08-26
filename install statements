@@ -1,0 +1,18 @@
+react navigation:
+npm install @react-navigation/bottom-tabs
+npm install @react-navigation/stack
+npm install @react-navigation/native
+npx expo install react-native-screens react-native-safe-area-context
+npx expo install react-native-gesture-handler
+
+react native paper:
+npm install react-native-paper
+npm install react-native-safe-area-context
+npm install react-native-vector-icons
+
+tunneling:
+npm i @expo/ngrok@^4.1.0
+npx expo start --tunnel
+
+async storage:
+npm install @react-native-async-storage/async-storage
